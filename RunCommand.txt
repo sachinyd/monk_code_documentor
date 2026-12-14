@@ -1,0 +1,1 @@
+python -m tests/run_agent_trial.py source/sample_repo.zip
